@@ -2,6 +2,48 @@
 
 本节主要记录 p4vasp 的更新历史。
 
+## 2026-11-28 更新内容：
+
+1） Bulk 保存时也生成独立重建脚本（ASE Python 脚本 + 可编辑的 `p4v bulk …` Bash 命令，默认输出 POSCAR.rebuilt，不覆盖）。
+
+2） 固定原子在预览和 Show 里显示 X 标记（含任一 F 的 selective flags）。
+
+3） Cairo 视图的键线改细到原来的 70%。
+
+4） Show 和启动预览底栏按元素列出选中原子的索引（零基、升序、周期副本去重）。
+
+## 2026-11-27 更新内容：
+
+1） Bulk → Preview 3D 现在显式显示晶胞边框，按原子及完整晶胞共同取景。
+
+2） DOS → Graph → Export 新增 PNG 导出（共八种格式，白底，支持中文路径）。
+
+## 2026-11-26 更新内容：
+
+1） 启动时的内嵌结构预览现在可以直接编辑（空格选、Shift 框选、方向键移动、Shift 方向键旋转、Delete 删除，改的是初始结构，File → Save 保存）。
+
+2） 普通 Show 改用与主界面共用的 Cairo 渲染（等值面和透视仍走 OpenGL）。
+
+3） 气相 Build 3D 的 Charge 默认 0、Multiplicity 默认 1，留空就按默认值。
+
+4） 打包了新的 Windows 便携版（2026-11-26，源 b448be94）。
+
+## 2026-11-25 更新内容：
+
+1） 每日一句改按日期排期（SQLite 1000 条，2026-11-25 至 2029-08-20，悬停看日期/来源/思考问题）。
+
+2） 元素资料表改成 118 元素彩色周期表，点击元素弹窗编辑质量/半径/颜色/Magmom/U/J；周期表和单原子页都自适应窗口大小。
+
+3） 单原子弹窗新增参考与计算设置（NIST 原子数据、电荷/自旋/盒子、INCAR 预览）及常温常压固相参考。
+
+4） 磁矩来源说明：Use reference 改名 Use atomic 2S（Fe 的 2S 估计 4 μB 与预设 3 μB 并列显示）。
+
+5） Databases 新增第 19 张卡片 periodic table（periodictable.com）。
+
+6） 修复 Wayland 下 k 点查看器关闭问题（标题栏关闭或 Esc 只关查看器，主程序继续运行）。
+
+7） `p4v POSCAR` 启动后主区域直接显示只读结构预览（取代默认 Info 空白页）。
+
 ## 2026-11-24 更新内容：
 
 1） Surface 来源下拉框改成一排三个按钮（Metal preset、Use bulk result、Open POSCAR/CIF），当前来源高亮。
