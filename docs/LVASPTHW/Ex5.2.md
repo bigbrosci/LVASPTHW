@@ -13,12 +13,12 @@ https://github.com/bigbrosci/p4vasp/tree/p4vasp-py3
 ```bash
 git clone -b p4vasp-py3 https://github.com/bigbrosci/p4vasp.git
 cd p4vasp
-bash install.sh
+bash install/install.sh
 ```
 
 注意 `-b p4vasp-py3` 这个分支不能省。直接 `git clone` 不加分支，拉下来的是默认分支，不是你要的这个版本。
 
-`install.sh` 会自动识别 Mac、Ubuntu 以及其他 Linux 系统。装完之后，会弹出来界面以及后面的简单设置说明。
+`install/install.sh` 会自动识别 Mac、Ubuntu 以及其他 Linux 系统。装完之后，会弹出来界面以及后面的简单设置说明。
 
 需要注意的有 2 点：
 
@@ -26,7 +26,7 @@ bash install.sh
 
 2） Mac 可能会有些慢，放哪里让它自己慢慢跑即可。
 
-别干这种傻事：装的时候用 `source install.sh`。安装脚本只用 `bash install.sh` 跑，`source` 那个入口已经撤掉了。
+别干这种傻事：装的时候用 `source install/install.sh`。安装脚本只用 `bash install/install.sh` 跑，`source` 那个入口已经撤掉了。
 
 ## 老用户更新 p4vasp 的步骤
 
@@ -35,12 +35,12 @@ bash install.sh
 ```bash
 cd XXX/p4vasp
 git pull
-bash install.sh --build-only
+bash install/install.sh --build-only
 ```
 
 这里的 `XXX` 是你自己放 p4vasp 的那个目录，换成你自己的路径。比如下面的是我的安装目录：`/Users/bigbrosci/opt/p4vasp`
 
-先 `git pull` 把最新的代码拉下来，再跑一遍 `install.sh`，就更新完了。只更新源码、不想打开界面的时候，用 `bash install.sh --build-only`，只重新编译，不启动。
+先 `git pull` 把最新的代码拉下来，再跑一遍 `install/install.sh`，就更新完了。只更新源码、不想打开界面的时候，用 `bash install/install.sh --build-only`，只重新编译，不启动。
 
 注意两件事：
 
@@ -70,7 +70,7 @@ Windows 用户直接去这个网盘链接下载就行。最新版的 Windows EXE
 
 ## 总结
 
-- 新用户：`git clone -b p4vasp-py3`，再 `bash install.sh`，按最后输出提示加载（Mac 上一般是 `source ~/.zshrc`）。
-- 老用户：不用重新下载，`git pull` + `bash install.sh --build-only` 就行；本地有改动先提交或暂存再 pull。
+- 新用户：`git clone -b p4vasp-py3`，再 `bash install/install.sh`，按最后输出提示加载（Mac 上一般是 `source ~/.zshrc`）。
+- 老用户：不用重新下载，`git pull` + `bash install/install.sh --build-only` 就行；本地有改动先提交或暂存再 pull。
 - 想用 ASE、SMILES、DOS 分析这些功能：再跑一遍 `bash install/install-science.sh`。
 - Windows 用户：去上面的百度网盘链接下载。

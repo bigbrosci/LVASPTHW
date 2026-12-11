@@ -2,6 +2,164 @@
 
 本节主要记录 p4vasp 的更新历史。
 
+## 2026-12-11 更新内容：
+
+1） 发布 1.0.0（2026-12-11）：语义化版本从 1.0.0 开始，版本号见 About 和 p4v --version，CHANGELOG 记录；VASP 命令行工具接入 Windows EXE（p4vasp-console.exe energy 等，待 Windows 打包验证）。
+
+2） 修复 Analysis 收敛图问题：Forces/Selected forces 图不画曲线、先看其他页面后 Energy/Forces 图空白、VAC/Dielectric 左侧控制栏被截。
+
+3） Analysis 菜单统一：Electronic、Convergence、Mechanics 三个菜单取消，并入一个分组的 Analysis 菜单（电子结构｜收敛｜振动与动力学｜STM｜独立窗口）；DOS + bands、Energy/Forces convergence 加入 Analysis；移除旧 STM Window 菜单项。
+
+4） 修复图 x 轴标题在矮窗口被裁的问题。
+
+5） Ubuntu 安装脚本增加 freeglut3-dev（k 点查看器需要）。
+
+6） 图的刻度数字小数位统一（按刻度间隔定小数位，如 -10.10）。
+
+7） Step 轴只用整数刻度（收敛图 x 轴显示 1、2、3……）。
+
+8） Y 轴刻度加大间隔（约 45 像素一个）。
+
+9） 左侧新增 Analysis 按钮页（分组卡片+文件提示），DOS+bands、Vibrations、STM 三个按钮收进其中。
+
+10） Settings 新增强调色（Blue/Pink/Purple/Green/Orange/Teal 六色），保存后立即生效。
+
+11） 去掉结构视图的悬停说明框（包括后加的“?”圆标），左侧新增 Help 按钮页（鼠标、键盘、终端打开文件、命令行工具带 Copy、脚本）。
+
+## 2026-12-10 更新内容：
+
+1） 现代化外观（布局不变）：3D 结构视图美化（渐变背景、高光球体、两段键、半透明晶胞线、深度雾化、元素图例、选中环光晕）。
+
+2） Settings 新增外观主题：Light（默认）/Dark/Follow system，保存后所有窗口立即切换。
+
+3） 图标统一改线条风格（Cairo 矢量绘制，HiDPI 清晰，随深浅色重绘）；二维图改白底、石板色、无衬线字体、线宽 ×1.3。
+
+4） 主侧栏 9 个按钮改 macOS 风格图标（超椭圆渐变、悬停上浮动画）；3D 视图提速（球体贴图缓存、拖动时画轻量帧）。
+
+5） Settings 菜单直接显示 General 与 Elements 两项（取代“p4vasp data”）；Help 菜单改名 About。
+
+6） 左侧新增 AI chat 按钮（STM 与 Models 之间）：原 Edit → Copy for ChatGPT... 做成侧栏页，文字预览 + Refresh + Copy，不联网、不上传。
+
+## 2026-12-09 更新内容：
+
+1） Databases 新增 NIST CCCBDB 卡片（第 19 个，共 24 张）。
+
+## 2026-12-08 更新内容：
+
+1） 用户决定：p4vasp 今后只修 bug，不再增加 GUI 功能；新的可视化工作放到 qrob_v3。
+
+2） bulk 页新增 Materials Project 导入（按 mp-ID/化学式/化学体系搜索，最多 50 条，按 energy above hull 排序；as stored/primitive/conventional；保存 POSCAR + mp_source.json；API key 存 ~/.p4vasp/mp_api_key）。
+
+3） bulk 页改左右分栏（左上 Build with ASE、左下 Materials Project 导入，右 Structure 嵌入只读视图）。
+
+4） XYZ 旋转按钮改为“− X +”；Sphere 滑条改紧凑“●”按钮（点击弹出滑条，滚动以 0.1× 步进）。
+
+5） 启动空白结构区新增 p4vasp-py3 标志与每日一句（空视图居中显示，读入结构后每日一句回到底栏）。
+
+6） 修复重复晶胞后选中原子的所有周期副本都画蓝圈的问题，现在只标所选副本。
+
+7） 命令行工具加 --json（energy、structure、minforce、extract、supercell、unselect、sortz、pp/potcar、bulk、DOS 分析；标准输出只有一个 p4vasp-cli/1 对象）。
+
+8） 新增 p4v relax 机器学习力场预优化（MACE、UMA/fairchem、EMT；输出 POSCAR_mlip、relax_mlip.traj、relax_mlip.json）。
+
+## 2026-12-07 更新内容：
+
+1） 主窗口支持拖放打开文件和文件夹（文件夹按在该目录启动 p4v 的规则打开；NEB 文件夹逐个打开子文件夹）。
+
+2） 结构球默认 2.0×（启动预览、Show、Sphere 滑块、Control 统一）。
+
+3） Models 新增 NEB 页（第六页：初始/末态、默认 4 个图像、IDPP 或 Linear 插值、查看器播放；保存 00…NN/POSCAR + INCAR + POTCAR）。
+
+4） Settings 分为 General 与 Elements 两页（General：POTCAR 库文件夹、结构视图默认球大小 0.5–5×，默认 2.0×）。
+
+## 2026-12-05 更新内容：
+
+1） 顶层目录整理：install.sh、install.md、diagnostic.py 移入 install/，启动器 p4v.sh、p4v-windows.cmd 移入新建的 bin/，memory.md 和 update_history/ 移入新建的 agent/；其他设备拉取后需重跑 bash install/install.sh --build-only 重写 p4v 别名。
+
+2） 删除三个科学环境转发脚本（install-ase.sh、install-pymatgen.sh、install-rdkit.sh），只留 install/install-science.sh；删了本机未用的旧环境 .venv-ase 和 .venv-smiles。
+
+3） 新增 VASP 命令行工具（bin/vasp_tools.py，经 p4v 调用）：p4v energy、structure、minforce、extract、supercell、unselect、sortz，p4v tools 列出全部；旧的 10 个 utils 脚本删除。
+
+4） VTST NEB 映像的 fmax 改用 OUTCAR 的 FORCES: max atom（vasprun.xml 存的力不对），表中注明。
+
+5） 打包了新的 Windows 便携版（2026-12-05，源 eed68c07，ZIP 190.4 MiB）：GUI Python 3.14.9/GTK 3.24.52，worker CPython 3.13.17，内置 ASE 3.29.0、RDKit 2026.09.1、pymatgen 2026.10.24。
+
+## 2026-12-04 更新内容：
+
+1） 打开多个结构时，左侧工具栏右边新增 Structures 列表，按打开顺序列文件，单击切换，与 System 下拉框双向同步；只有一个结构时不显示。
+
+## 2026-12-01 更新内容：
+
+1） 删除 File → Save Settings 菜单项（避免与新 Settings 混淆）。
+
+2） 顶部菜单新增 Settings（Help 左侧），子项 p4vasp data 打开独立周期表窗口；Models 移除资料页，只剩五个建模页。
+
+3） 共享结构工具栏的 POTCAR 移到最后（图片导出之后）。
+
+4） 结构工具栏改按控件宽度自动分行（单行/两行/三行，取消箭头溢出菜单）。
+
+5） 结构视图 X/Y/Z 旋转组旁新增 POTCAR 一键生成按钮（按保存的库和元素偏好，在载入结构文件目录直接生成）；File 菜单的 Generate POTCAR 移除。
+
+6） 生成后弹出紧凑信息表（元素/原子数/种类/ENMAX/ZVAL/价电子数，可单独复制；显示版本/库标签、保存路径、最大 ENMAX、中性价电子总数）。
+
+7） 本地赝势库目录改名：database/potcars/ → database/6.4/ → database/potpaw_PBE.64/（用户最终指定），同步默认查找和空库提示；旧保存路径和元素偏好兼容。
+
+8） p4vasp data 元素属性的 POTCAR defaults 改按钮选择（Cu、Cu_pv 等互斥高亮），选择更新只读 ZVAL/ENMAX，底部 Save 才保存。
+
+9） 新增最短命令 p4v pp（= p4v potcar），按 POSCAR 物种顺序生成 POTCAR；p4v pp Cu O H 手动给顺序，Cu_pv 指定变体；默认保护已有输出，--force 才替换。
+
+10） File 和 INCAR 页新增 Generate POTCAR 窗口（当前初始结构或单独打开 POSCAR、选库和种类、看 ZVAL/ENMAX、保存默认并生成）。
+
+11） data/resources/potcar.json 保存官方来源和日期的标准 DFT 推荐（VASP Wiki 2026-10 起，2026-12-01 核对）；个人默认按库保存在用户目录，重启和更新后保留。
+
+12） Control/Build 右栏改紧凑布局（按钮随宽度换行，取消底部横向滚动条；Build 坐标显示六位有效数字，编辑时恢复完整值）。
+
+## 2026-11-30 更新内容：
+
+1） 修复 INCAR → Build 工具栏切换段错误（第二次进 Build 崩溃，改先分离共享 Cairo 模型再拆分栏）。
+
+2） 新增 Ctrl + 左键拖动选中原子（沿屏幕平面平移，拖动时预览，松开提交一次可撤销编辑，Esc 取消；无选中时仍旋转视角）。
+
+3） Show／Measure／Build 共用同一结构视图（Measure 直接用 Show 的 Cairo 模型和工具栏，复用帧/旋转/缩放/平移/投影/显示/选区；Back to model 回全宽 Show）。
+
+4） X／Y／Z 视角旋转改双向按钮（每轴两侧 +15°/−15°，绕质量中心）。
+
+## 2026-11-29 更新内容：
+
+1） Structure → Measure 新增：主窗口左结构右 Z-matrix/距离表，选择带入、实时更新，Back to model 保留选择返回。
+
+2） Show 工具栏改主窗口全宽显示，Measure 带回帧/视角/选择；Control、Build 改左右分栏。
+
+3） Build、Measure、主选择框、Local DOS、DOS 分析统一零基索引，Build 新原子物种编号也零基。
+
+4） Show、Control、Build 共用模型上方工具栏（视角/投影/缩放/晶胞/背景/图片导出），窄时自动换行或进溢出菜单。
+
+5） Cairo 结构视图首次载入默认放大 2 倍，Home 仍可看完整结构和晶胞。
+
+6） 结构 PNG 导出默认 800 px 宽（CLI 800×800），球体优先取元素库共价半径；每次导出同时生成重放脚本、视图预设和几何快照，按钮统一叫 Export PNG+Script。
+
+7） STM 工具栏改分栏：左侧可操作 Cairo 切面和相机工具，右侧原 GTK 参数。
+
+8） 新增结构编辑快捷键：Ctrl+S 打开保存对话框，Ctrl+Z 撤销最近 5 次修改，Ctrl+Shift+Z 重做，各面板共用历史。
+
+9） Build 原子表支持拖动排序（单行/多选，保存 POSCAR 按新顺序写元素组）。
+
+10） Models 新增 adsorption 吸附建模（吸附物/基底/放置参数/结果四格，三视图沿用 Show 的选择、导航和键盘编辑，各自 5 步撤销/重做）。
+
+11） 吸附位点识别：1/2/3/4 个基底原子分别识别顶位/桥位/三重/四重空心位。
+
+12） 吸附双锚点：Single/Dual binding，Get A1/B1、Get A2/B2 捕获，刚性对齐按中点定位，间距不同显示偏差。
+
+13） 共享工具栏新增键线开关（默认显示）、X/Y/Z 视角旋转（每次 15°，绕质量中心）、Sphere 滑块（1×–3×，与 Control 同步）。
+
+14） Perspective 与 Orthographic 在同一 Cairo 视图内切换，保留相机和选择；结构 PNG 支持相同焦距与平移。
+
+15） 结构工具栏和 Control 移除 Back、Left、Right、Top、Side 视角图标，仅保留 Front 和 Bottom。
+
+16） 背景改单个 Background color 图标（默认白色，色块网格+自定义色），晶胞线按对比度切换。
+
+17） Databases 新增 VTST Tools、ASE 文档、Pymatgen GitHub、RDKit 官网，共 23 条。
+
 ## 2026-11-28 更新内容：
 
 1） Bulk 保存时也生成独立重建脚本（ASE Python 脚本 + 可编辑的 `p4v bulk …` Bash 命令，默认输出 POSCAR.rebuilt，不覆盖）。
