@@ -72,7 +72,7 @@ Linux下面基本都会自带，不论你用什么操作系统，**必须要学�
 
 * 3）[**p4vasp**](http://www.p4vasp.at)
 
-  [http://www.p4vasp.at/](http://www.p4vasp.at/)  主要有建模，可视化以及后处理的一些功能。这是大师兄本人最喜欢的建模软件。老版本是 Python2 的，已经没人维护了，新电脑上很难装；现在有了升级到 Python3 的新版本 p4vasp-py3，详见 p4vasp 板块，安装办法见「最新版 p4vasp 的获取方式」，不要再用 `sudo apt-get install p4vasp` 去装老版本。p4vasp很多功能可以用其他的软件替代，比如下面的[ASE](https://wiki.fysik.dtu.dk/ase/index.html)。
+  [http://www.p4vasp.at/](http://www.p4vasp.at/)  主要有建模，可视化以及后处理的一些功能。这是大师兄本人最喜欢的建模软件。老版本是 Python2 的，已经没人维护了，新电脑上很难装；现在有了升级到 Python3 的新版本 p4vasp-py3，详见 p4vasp 板块，安装办法见「p4vasp 安装」，不要再用 `sudo apt-get install p4vasp` 去装老版本。p4vasp很多功能可以用其他的软件替代，比如下面的[ASE](https://wiki.fysik.dtu.dk/ase/index.html)。
 
 * 4） **[ASE](https://wiki.fysik.dtu.dk/ase/index.html)**
 

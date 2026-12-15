@@ -18,7 +18,7 @@ WSL 可以跟Windows的VS-Code无缝衔接。使用Python写代码，脚本的�
 
 ```bash
 sudo apt-get  update 
-# p4vasp 的安装见 p4vasp 板块「最新版 p4vasp 的获取方式」，不要用 apt 装老版本
+# p4vasp 的安装见 p4vasp 板块「p4vasp 安装」，不要用 apt 装老版本
 sudo apt-get install libxcb-* 
 sudo apt-get install vim
 sudo apt-get install tree

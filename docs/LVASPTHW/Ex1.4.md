@@ -50,7 +50,7 @@ wsl --install
 
 #### 2 安装Ubuntu 18.0 
 
-Windows 目前支持很多Ubuntu的发行版本，我们这里只安装 Ubuntu 18。原因只有一个：这套教程是按 U18 写的。如果你不想用 U18，可以安装最新的Ubuntu 24，p4vasp 现在有 p4vasp-py3 新版，安装办法见 p4vasp 板块「最新版 p4vasp 的获取方式」，不用非得留在 U18 上。
+Windows 目前支持很多Ubuntu的发行版本，我们这里只安装 Ubuntu 18。原因只有一个：这套教程是按 U18 写的。如果你不想用 U18，可以安装最新的Ubuntu 24，p4vasp 现在有 p4vasp-py3 新版，安装办法见 p4vasp 板块「p4vasp 安装」，不用非得留在 U18 上。
 
 1. **通过 Microsoft Store 安装 Ubuntu**
 
@@ -76,7 +76,7 @@ Windows 目前支持很多Ubuntu的发行版本，我们这里只安装 Ubuntu 1
 
 #### 3. 安装p4vasp  
 
-p4vasp 现在有了升级到 Python3 的新版本 p4vasp-py3，安装办法见 p4vasp 板块「最新版 p4vasp 的获取方式」，不要再用 `sudo apt-get install p4vasp` 去装老版本，那个是 Python2 的老版本，新系统上很难装。
+p4vasp 现在有了升级到 Python3 的新版本 p4vasp-py3，安装办法见 p4vasp 板块「p4vasp 安装」，不要再用 `sudo apt-get install p4vasp` 去装老版本，那个是 Python2 的老版本，新系统上很难装。
 
 如果你想安装其他的软件，可以用类似的方式，比如VIM, Tree, firefox浏览器等:
 
@@ -147,7 +147,7 @@ qli@bigbro:~/Downloads$ bash Anaconda3-2024.10-1-Linux-x86_64.sh
 * WSL是什么？ 怎么安装？
 * Ubuntu有哪些版本？我们为什么要安装 Ubuntu 18？
 * Windows中的Terminal怎么安装，如何个性化设置？
-* Ubuntu中怎么安装其他软件？p4vasp 的安装办法见 p4vasp 板块「最新版 p4vasp 的获取方式」。
+* Ubuntu中怎么安装其他软件？p4vasp 的安装办法见 p4vasp 板块「p4vasp 安装」。
 * Ubuntu中怎么安装Anaconda？
 * 通过Anaconda安装ASE以及其他Python软件/库。
 

@@ -68,8 +68,9 @@ nav:
         - Ex12.6 能量、温度与化学: LVASPTHW/Ex12.6.md
     - p4vasp:
       - p4vasp 简介: p4vasp/intro.md
-      - 最新版 p4vasp 的获取方式: p4vasp/install.md
+      - p4vasp 安装: p4vasp/install.md
       - 最新更新内容: p4vasp/changelog.md
-      - p4v 的输入输出: p4vasp/io.md
-      - 键盘鼠标操作: p4vasp/keyboard-mouse.md      
+      - p4v 的输入: p4vasp/input.md
+      - p4v 的输出: p4vasp/output.md
+      - 键鼠操作: p4vasp/keyboard-mouse.md      
          

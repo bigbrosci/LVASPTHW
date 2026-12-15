@@ -1,4 +1,4 @@
-# 最新版 p4vasp 的获取方式
+# p4vasp 安装
 
 上一节说了 p4vasp 是干什么的，这一节就讲怎么拿到最新版的p4vasp。
 
@@ -65,15 +65,15 @@ bash install/install-science.sh
 
 它会把 ASE、RDKit、pymatgen 装进独立的 `.venv-science`，不碰 p4vasp 界面用的 Python。装一次就行。
 
-## Windows 下载的百度网盘链接
+## Windows 下载
 
-https://pan.baidu.com/s/5z-Fkh0Z4Qinjs2Zheznvew
+https://github.com/p4vasp/p4vasp/releases
 
-Windows 用户直接去这个网盘链接下载就行。最新版的 Windows EXE 里能直接调用 ASE 建 Bulk、调用 RDKIT 建分子模型，还带了 pymatgen 的 DOS 分析，这部分在「最新更新内容」里会说。
+Windows 用户直接去 GitHub Releases 下载就行。最新版的 Windows EXE 里能直接调用 ASE 建 Bulk、调用 RDKIT 建分子模型，还带了 pymatgen 的 DOS 分析。
 
 ## 总结
 
 - 新用户：`git clone -b p4vasp-py3`，再 `bash install/install.sh`，按最后输出提示加载（Mac 上一般是 `source ~/.zshrc`）。
 - 老用户：先 `git remote set-url origin https://github.com/p4vasp/p4vasp.git` 换仓库（换一次就行），再 `git pull` + `bash install/install.sh --build-only`；本地有改动先提交或暂存再 pull。
 - 想用 ASE、SMILES、DOS 分析这些功能：再跑一遍 `bash install/install-science.sh`。
-- Windows 用户：去上面的百度网盘链接下载。
+- Windows 用户：去 GitHub Releases 下载。
