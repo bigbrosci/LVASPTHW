@@ -32,10 +32,11 @@ bash install/install.sh
 
 ## 老用户更新 p4vasp 的步骤
 
-如果你以前已经装过 p4vasp，不用重新下载，直接在你原来那个文件夹里更新：
+如果你以前已经装过 p4vasp，不用重新下载，直接在你原来那个文件夹里更新。先说一件要紧的：仓库搬家了，从 bigbrosci/p4vasp 换到了 p4vasp/p4vasp。老用户先把 origin 换过来，换一次就行；不换的话，pull 的还是旧仓库，拉不到新版本。
 
 ```bash
 cd XXX/p4vasp
+git remote set-url origin https://github.com/p4vasp/p4vasp.git
 git pull
 bash install/install.sh --build-only
 ```
@@ -73,6 +74,6 @@ Windows 用户直接去这个网盘链接下载就行。最新版的 Windows EXE
 ## 总结
 
 - 新用户：`git clone -b p4vasp-py3`，再 `bash install/install.sh`，按最后输出提示加载（Mac 上一般是 `source ~/.zshrc`）。
-- 老用户：不用重新下载，`git pull` + `bash install/install.sh --build-only` 就行；本地有改动先提交或暂存再 pull。
+- 老用户：先 `git remote set-url origin https://github.com/p4vasp/p4vasp.git` 换仓库（换一次就行），再 `git pull` + `bash install/install.sh --build-only`；本地有改动先提交或暂存再 pull。
 - 想用 ASE、SMILES、DOS 分析这些功能：再跑一遍 `bash install/install-science.sh`。
 - Windows 用户：去上面的百度网盘链接下载。
