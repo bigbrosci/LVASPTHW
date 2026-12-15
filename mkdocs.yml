@@ -1,4 +1,4 @@
-site_name: LVASPTHW (3rd is OTW)
+site_name: LVASPTHW (3rd ed)
 theme:
     name: readthedocs
 site_url: http://www.bigbrosci.cn
@@ -49,12 +49,6 @@ nav:
         - Ex4.4 for + sed + POSCAR:   LVASPTHW/Ex4.4.md
         - Ex4.5 VASP任务的批量提交-1: LVASPTHW/Ex4.5.md
         - Ex4.6 VASP任务的批量提交-2: LVASPTHW/Ex4.6.md
-      - Chapter 5 p4vasp:
-        - Ex5.1 p4vasp 简介:    LVASPTHW/Ex5.1.md
-        - Ex5.2 最新版 p4vasp 的获取方式:    LVASPTHW/Ex5.2.md
-        - Ex5.3 最新更新内容:    LVASPTHW/Ex5.3.md
-        - Ex5.4 p4v 的输入输出:    LVASPTHW/Ex5.4.md
-        - Ex5.5 键盘鼠标操作:    LVASPTHW/Ex5.5.md
       - Chapter 11 分享中心: 
         - Ex11.1 常用数据库:         LVASPTHW/Ex11.1.md
         - Ex11.2 热力学数据库:       LVASPTHW/Ex11.2.md
@@ -71,5 +65,11 @@ nav:
         - Ex12.7 Cartesian与Direct坐标转换: LVASPTHW/Ex12.7.md
       - Chapter 13 XJB扯:
         - Ex13.1 科研不是儿戏:  LVASPTHW/Ex13.1.md
-        - Ex12.6 能量、温度与化学: LVASPTHW/Ex12.6.md      
+        - Ex12.6 能量、温度与化学: LVASPTHW/Ex12.6.md
+    - p4vasp:
+      - p4vasp 简介: p4vasp/intro.md
+      - 最新版 p4vasp 的获取方式: p4vasp/install.md
+      - 最新更新内容: p4vasp/changelog.md
+      - p4v 的输入输出: p4vasp/io.md
+      - 键盘鼠标操作: p4vasp/keyboard-mouse.md      
          

@@ -1,17 +1,19 @@
-# Ex5.2 最新版 p4vasp 的获取方式
+# 最新版 p4vasp 的获取方式
 
 上一节说了 p4vasp 是干什么的，这一节就讲怎么拿到最新版的p4vasp。
 
-## GitHub 链接
+## 官网与 GitHub 链接
 
-https://github.com/bigbrosci/p4vasp/tree/p4vasp-py3
+p4vasp 官网：https://p4vasp.github.io（功能介绍、安装说明、最新版本都在那里）
+
+GitHub：https://github.com/p4vasp/p4vasp/tree/p4vasp-py3
 
 ## 安装方式
 
 在终端里，复制粘贴下面三行命令，然后运行：
 
 ```bash
-git clone -b p4vasp-py3 https://github.com/bigbrosci/p4vasp.git
+git clone -b p4vasp-py3 https://github.com/p4vasp/p4vasp.git
 cd p4vasp
 bash install/install.sh
 ```
@@ -66,7 +68,7 @@ bash install/install-science.sh
 
 https://pan.baidu.com/s/5z-Fkh0Z4Qinjs2Zheznvew
 
-Windows 用户直接去这个网盘链接下载就行。最新版的 Windows EXE 里能直接调用 ASE 建 Bulk、调用 RDKIT 建分子模型，还带了 pymatgen 的 DOS 分析，这部分在下一节 Ex5.3 里会说。
+Windows 用户直接去这个网盘链接下载就行。最新版的 Windows EXE 里能直接调用 ASE 建 Bulk、调用 RDKIT 建分子模型，还带了 pymatgen 的 DOS 分析，这部分在「最新更新内容」里会说。
 
 ## 总结
 

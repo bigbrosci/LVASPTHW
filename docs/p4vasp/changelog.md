@@ -1,6 +1,46 @@
-# Ex5.3 最新更新内容
+# 最新更新内容
 
 本节主要记录 p4vasp 的更新历史。
+
+## 2026-12-14 更新内容：
+
+1） 1.1.0 界面语言：Settings › General › Language 支持 11 种语言（English、简体中文、繁體中文、Español、हिन्दी、العربية、Français、Português、Русский、日本語、Deutsch），重启后生效；P4VASP_LANGUAGE 环境变量可覆盖，阿拉伯语自右向左；原生 FLTK 窗口、坐标轴标签、每日一句不翻译。
+
+2） 1.1.1 修复读取多个 vasprun.xml 后崩溃（SWIG 对象所有权引用计数问题），纯 Python 修复，无需重新编译。
+
+3） 1.2.0 功函数：Analysis › Local potential 给出真空能级、E_F 和功函数 Φ＝真空能级−E_F，图上可开关两条水平线。
+
+4） 1.2.0 k 点能带路径：View k-points 在有 line mode KPOINTS 时画出能带路径并标点名，右键可开关。
+
+5） 1.3.0 收敛图可看选中原子受力（周期像只算一次）。
+
+6） 1.3.0 重读文件保留视角与帧：F5 刷新、报告新增帧、未保存编辑先确认。
+
+7） 1.3.0 Models 新增 AI pre-relax（机器学习力场预优化进界面）。
+
+8） 1.3.0 AI chat 新增 AI assistant（可接 Claude / Ollama，真实对话未实测）。
+
+## 2026-12-13 更新内容：
+
+1） 官网 https://p4vasp.github.io 首版已推送到 p4vasp/p4vasp.github.io 仓库（中英切换），GitHub Pages 待在仓库设置里启用。
+
+2） 1.0.7 Windows 命令行程序改名：p4vasp-console.exe 改为 p4v.exe（图形界面仍为 p4vasp.exe）；旧版本导出的重放脚本需改名或重新导出；README 加可选的 PATH 步骤。
+
+3） 1.0.8 启动界面名言下方新增公众号、QQ群、大师兄科研群-VI 二维码，点击放大；菜单栏 QQ群 改为三个群。
+
+4） 1.0.9 修复二面角：Measure、Edit sub-Z-matrix、Show (old) 改为带符号的常用二面角（反式 180°、顺式 0°），Show (old) 输出由弧度改角度。
+
+## 2026-12-12 更新内容：
+
+1） 1.0.2 菜单栏 About 右侧新增公众号、QQ群、微信群，点击弹出二维码。
+
+2） 1.0.3 菜单栏 QQ群 同时显示两个群，并排卡片带复制群号按钮。
+
+3） 1.0.4 菜单栏新增使用教程，链接 www.bigbrosci.com 与 www.bigbrosci.cn。
+
+4） 1.0.5 主页改为 https://p4vasp.github.io，About 显示 Homepage 与 Source code 两行。
+
+5） 1.0.6 源码迁往独立仓库 github.com/p4vasp/p4vasp（About、Help、Windows 更新器同步；旧 checkout 需 git remote set-url 更新 origin）。
 
 ## 2026-12-11 更新内容：
 
@@ -25,6 +65,10 @@
 10） Settings 新增强调色（Blue/Pink/Purple/Green/Orange/Teal 六色），保存后立即生效。
 
 11） 去掉结构视图的悬停说明框（包括后加的“?”圆标），左侧新增 Help 按钮页（鼠标、键盘、终端打开文件、命令行工具带 Copy、脚本）。
+
+12） 1.0.1 Database 菜单分三项（Databases、Useful tools、Useful links），Community 移到 About → Community 独立窗口。
+
+13） Windows 1.0.0 已在 Windows 电脑打包完成（成品细节未核验）。
 
 ## 2026-12-10 更新内容：
 
